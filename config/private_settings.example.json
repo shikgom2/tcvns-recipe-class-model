@@ -1,0 +1,10 @@
+{
+ "features_csv": "<feature table, CSV>",
+ "meta_csv": "<metadata, CSV>",
+ "test_participant_keys": "<text file: one '<participant>__<session_id>' per line, recordings of the test-set participants>",
+ "duplicate_session_keys": ["<'<participant>__<session_id>' of a duplicate recording file to drop>"],
+ "rule_module": "<Python file providing label() and near_boundary(); see model/rule_interface.py>",
+ "n_synthetic_rows": null,
+ "frozen_model": "<frozen model file, for evaluation/test_set.py>",
+ "output_dir": "outputs"
+}

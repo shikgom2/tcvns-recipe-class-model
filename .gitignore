@@ -1,0 +1,28 @@
+# Only the files listed below belong to this repository; everything else in this folder is ignored.
+# The data, the rule module, the private settings, model files and outputs are kept outside the repository.
+# To track a new file, add it to this list.
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/config/
+/config/*
+!/config/private_settings.example.json
+!/model/
+/model/*
+!/model/__init__.py
+!/model/augment.py
+!/model/data.py
+!/model/features.py
+!/model/predict.py
+!/model/rule_interface.py
+!/model/settings.py
+!/model/train.py
+!/evaluation/
+/evaluation/*
+!/evaluation/__init__.py
+!/evaluation/extended_cv.py
+!/evaluation/metrics.py
+!/evaluation/test_set.py
